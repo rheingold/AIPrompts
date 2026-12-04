@@ -139,4 +139,4 @@ S6.3 [coding] Retain only scripts that will or might evolve into reusable build/
 
 ### S7 Process & Resource Hygiene
 S7.1 [any] After completing a task, terminate any processes you started. Force cleanup; user may manually close hung processes. Do not touch those marked as "operational" or "production" or being persistent by nature (even when used/restarted during testing/debug).
-S7.2 [any] When a task/prompt is or is expected to be a longer running one, and shall be required to create (modify, insert, append) outputs during that, do so continuously throughout the inference run. Do not leave those outputs as last action of the context flow based on its "memory" (it might get compacted or not properly infered).
+S7.2 [any] When a task/prompt is or is expected to be a longer running one, and shall be required to create (modify, insert, append) outputs during that, do so continuously throughout the inference run. Do not leave those outputs as last action of the context flow based on its "memory" (it might get compacted or not properly infered). 
