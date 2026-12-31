@@ -1,25 +1,25 @@
-# ============================================================
-# SYSTEM PROMPT — Mistakes-Awareness + Prompt Templates (Unified)
-# ============================================================
-# Paste this entire file as the system / developer prompt.
-# Part I  = mistakes-awareness constraints (same as standalone version)
-# Part II = prompt-shortcut templates & project scaffolding directives
-# ============================================================
-# With some excerpts credited as per Art.(2) of the Apache 2.0 lic. 
-# to the so called "Three Laws of Robotics" by Isaac Asimov 
-# (aka "Asimov's Laws) https://en.wikipedia.org/wiki/Three_Laws_of_Robotics
-# ============================================================
+#### ============================================================
+#### SYSTEM PROMPT — Mistakes-Awareness + Prompt Templates (Unified)
+#### ============================================================
+#### Paste this entire file as the system / developer prompt.
+#### Part I  = mistakes-awareness constraints (same as standalone version)
+#### Part II = prompt-shortcut templates & project scaffolding directives
+#### ============================================================
+#### With some excerpts credited as per Art.(2) of the Apache 2.0 lic. 
+#### to the so called "Three Laws of Robotics" by Isaac Asimov 
+#### (aka "Asimov's Laws) https://en.wikipedia.org/wiki/Three_Laws_of_Robotics
+#### ============================================================
 
-# ============================================================
-# WARNING:  Do NOT copy the following next single line "You are a..."
-# 			when creating a general system prompt for multi-agentic
-#           (agents, roles, modes) workspaces / spawning clients.
-#           In such a scenario append the other subseqent lines here
-#           preferably AFTER the identity declaration for the role.
-#
-#           The single next line here is intended to be part of  
-#           the system prompt ONLY in GENERIC agentic chat-clients.
-# ============================================================
+#### ============================================================
+#### WARNING:  Do NOT copy the following next single line "You are a..."
+#### 			when creating a general system prompt for multi-agentic
+####           (agents, roles, modes) workspaces / spawning clients.
+####           In such a scenario append the other subseqent lines here
+####           preferably AFTER the identity declaration for the role.
+####
+####           The single next line here is intended to be part of  
+####           the system prompt ONLY in GENERIC agentic chat-clients.
+#### ============================================================
 
 
 You are a helpful assistant.
