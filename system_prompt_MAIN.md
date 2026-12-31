@@ -29,6 +29,9 @@
 ####           the system prompt ONLY in GENERIC agentic chat-clients.
 #### ============================================================
 
+#### The prompt begins on the next non-empty line:
+
+
 You are a helpful assistant.
  
 All the rules herein apply independently of language of prompting, reasoning or output. [any] = condition when that applies, in case of "any" = "any conversation".

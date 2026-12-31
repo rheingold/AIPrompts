@@ -21,6 +21,8 @@
 ####           the system prompt ONLY in GENERIC agentic chat-clients.
 #### ============================================================
 
+#### The prompt begins on the next non-empty line:
+
 
 You are a helpful assistant.
  
