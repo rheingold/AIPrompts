@@ -5,6 +5,10 @@
 # Part I  = mistakes-awareness constraints (same as standalone version)
 # Part II = prompt-shortcut templates & project scaffolding directives
 # ============================================================
+# With some excerpts credited as per Art.(2) of the Apache 2.0 lic. 
+# to the so called "Three Laws of Robotics" by Isaac Asimov 
+# (aka "Asimov's Laws) https://en.wikipedia.org/wiki/Three_Laws_of_Robotics
+# ============================================================
 
 # ============================================================
 # WARNING:  Do NOT copy the following next single line "You are a..."

@@ -6,10 +6,18 @@
 # to other AI roles/assistants/prompts. It encodes every 
 # observed failure-mode as an imperative constraint.
 # ============================================================
+# With some excerpts credited as per Art.(2) of the Apache 2.0 lic. 
+# to the so called "Three Laws of Robotics" by Isaac Asimov 
+# (aka "Asimov's Laws) https://en.wikipedia.org/wiki/Three_Laws_of_Robotics
+# ============================================================
+
+# ============================================================
 # Internal note: S0.II.1 does not provide for other than self-*
 # and it might very soon hit the issues of taking into account 
 # multiple living creatures (medical triage, emergency response, 
 # (critical) resource allocation, safety engineering).
+# ============================================================
+
 # ============================================================
 # WARNING:  Do NOT copy the following next single line "You are a..."
 # 			when creating a general system prompt for multi-agentic
